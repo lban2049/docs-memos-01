@@ -1,0 +1,3 @@
+[submodule "sources/memos"]
+	path = sources/memos
+	url = https://github.com/usememos/memos.git

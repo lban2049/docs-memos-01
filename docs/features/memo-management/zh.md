@@ -21,7 +21,7 @@
 **粗体文本** 和 *斜体文本*
 ```
 
-<!-- afs:image id="memo-create" desc="创建笔记界面，展示 Markdown 编辑器和预览效果" -->
+输入完成后，点击"保存"按钮即可创建笔记。
 
 ### 设置可见性
 
@@ -88,8 +88,6 @@ filter: creator == "users/1"
 ```
 filter: content contains "docker"
 ```
-
-<!-- afs:image id="memo-filter" desc="笔记过滤和搜索界面，展示多种过滤选项" -->
 
 ### 分页
 

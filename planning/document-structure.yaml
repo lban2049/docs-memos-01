@@ -1,0 +1,119 @@
+project:
+  title: "Memos"
+  description: "开源、自托管的笔记服务，隐私优先，轻量级知识管理系统"
+
+documents:
+  - title: "概述"
+    description: "Memos 项目介绍、核心特性和技术架构概览"
+    path: "/overview"
+    sourcePaths:
+      - "sources/memos/README.md"
+      - "sources/memos/AGENTS.md"
+    icon: "lucide:home"
+
+  - title: "快速开始"
+    description: "安装部署和基本使用入门"
+    path: "/getting-started"
+    sourcePaths:
+      - "sources/memos/README.md"
+      - "sources/memos/.github"
+    icon: "lucide:rocket"
+
+  - title: "功能使用指南"
+    description: "Memos 核心功能的详细使用说明和最佳实践"
+    path: "/features"
+    sourcePaths:
+      - "sources/memos/web/src"
+      - "sources/memos/server"
+    icon: "lucide:book-open"
+    children:
+      - title: "笔记管理"
+        description: "创建、编辑、查询和管理笔记"
+        path: "/features/memo-management"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/memo_service.proto"
+          - "sources/memos/server/router/api/v1/memo_service.go"
+
+      - title: "用户和权限"
+        description: "用户管理、认证和权限控制"
+        path: "/features/user-management"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/user_service.proto"
+          - "sources/memos/proto/api/v1/auth_service.proto"
+          - "sources/memos/server/router/api/v1/user_service.go"
+
+      - title: "附件管理"
+        description: "文件上传、存储和附件管理"
+        path: "/features/attachment"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/attachment_service.proto"
+          - "sources/memos/server/router/api/v1/attachment_service.go"
+
+      - title: "标签和快捷方式"
+        description: "使用标签分类和快捷方式提高效率"
+        path: "/features/tags-shortcuts"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/shortcut_service.proto"
+          - "sources/memos/server/router/api/v1/shortcut_service.go"
+
+  - title: "API 参考"
+    description: "完整的 REST API 和 gRPC API 接口文档"
+    path: "/api"
+    sourcePaths:
+      - "sources/memos/proto/api/v1"
+    icon: "lucide:code"
+    children:
+      - title: "认证 API"
+        description: "用户认证、登录、注册和令牌管理"
+        path: "/api/auth"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/auth_service.proto"
+          - "sources/memos/server/auth/authenticator.go"
+
+      - title: "笔记 API"
+        description: "笔记的 CRUD 操作、查询和批量管理"
+        path: "/api/memo"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/memo_service.proto"
+          - "sources/memos/server/router/api/v1/memo_service.go"
+
+      - title: "用户 API"
+        description: "用户管理、配置和用户设置"
+        path: "/api/user"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/user_service.proto"
+          - "sources/memos/server/router/api/v1/user_service.go"
+
+      - title: "附件 API"
+        description: "文件上传、下载和附件管理"
+        path: "/api/attachment"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/attachment_service.proto"
+          - "sources/memos/server/router/api/v1/attachment_service.go"
+
+      - title: "其他 API"
+        description: "活动记录、快捷方式、身份提供商等其他 API"
+        path: "/api/other"
+        sourcePaths:
+          - "sources/memos/proto/api/v1/activity_service.proto"
+          - "sources/memos/proto/api/v1/shortcut_service.proto"
+          - "sources/memos/proto/api/v1/idp_service.proto"
+          - "sources/memos/proto/api/v1/instance_service.proto"
+
+  - title: "架构概览"
+    description: "技术栈、系统架构和核心设计"
+    path: "/architecture"
+    sourcePaths:
+      - "sources/memos/AGENTS.md"
+      - "sources/memos/cmd"
+      - "sources/memos/server"
+    icon: "lucide:layout"
+
+  - title: "开发指南"
+    description: "开发环境配置、贡献流程和编码规范"
+    path: "/development"
+    sourcePaths:
+      - "sources/memos/AGENTS.md"
+      - "sources/memos/.github"
+      - "sources/memos/scripts"
+    icon: "lucide:git-branch"

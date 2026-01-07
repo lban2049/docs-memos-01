@@ -17,3 +17,10 @@ source:
 # Documentation settings (for publish)
 projectLogo: ""
 translateLanguages: []
+
+appUrl: https://bbqa6fhpf6d34dhv6aadz5fqwz7bs6t6kkvv3lhmok4.did.abtnet.io
+boardId: memos-OB46
+# Checkout ID for document deployment service
+checkoutId: ""
+# Should sync branding for documentation
+shouldSyncBranding: ""

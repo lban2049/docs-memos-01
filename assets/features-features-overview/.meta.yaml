@@ -12,3 +12,8 @@ documents:
     hash: 7b355f9649ca9a2504181a136a3c82a350b544510377fbbf6718ce230c2e1955
 languages:
   - zh
+  - en
+translations:
+  en:
+    sourceHash: 29405efeb3ff7d462053da55f6f2c308e6df082e2a386f1257c7e89c0540104b
+    translatedAt: 2026-01-07T09:22:58.063Z

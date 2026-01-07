@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: memo-relations
+  key: memo-knowledge-graph
+  desc: 笔记关系图谱，展示笔记之间的引用和关联关系
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T04:59:37.753Z
+  shared: false
+documents:
+  - path: features/memo-management
+    hash: a9bf49cb7812496e71d03a847031e5fcdc4461a68d02e5b587ec18f68dc356c2
+languages:
+  - zh

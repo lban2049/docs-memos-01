@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: sso-auth-flow
+  key: memos-sso-auth-flow
+  desc: SSO 单点登录流程图，展示 OAuth/OIDC 认证流程
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T05:00:24.387Z
+  shared: false
+documents:
+  - path: api/auth
+    hash: 02a26b020b86dc09cfec71b6dbd8eacc01d0cc7124814c313d2f4d41ee454af4
+languages:
+  - zh

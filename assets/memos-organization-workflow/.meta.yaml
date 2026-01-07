@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: tags-shortcuts-workflow
+  key: memos-organization-workflow
+  desc: 标签和快捷方式的工作流程图，展示如何使用标签分类和快捷方式快速访问笔记
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T05:00:24.321Z
+  shared: false
+documents:
+  - path: features/tags-shortcuts
+    hash: 95515e8e2de8667349f696f0cfad8ad530455dd57b966627fe7f9f7f432d71ab
+languages:
+  - zh

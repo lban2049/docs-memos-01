@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: auth-flow
+  key: memos-auth-flow
+  desc: Memos 认证流程图，展示登录、JWT 令牌颁发和 PAT 使用的流程
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T04:59:44.097Z
+  shared: false
+documents:
+  - path: features/user-management
+    hash: 67ff8b5c322371908ab78bc2ab05804abff495fbe0e00072319b284c3562da97
+languages:
+  - zh

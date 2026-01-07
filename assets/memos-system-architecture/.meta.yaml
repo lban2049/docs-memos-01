@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: system-architecture
+  key: memos-system-architecture
+  desc: Memos 系统架构图，展示前端、后端、API 层、存储层和插件系统的关系
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T05:00:51.115Z
+  shared: false
+documents:
+  - path: architecture
+    hash: b43f3de9b82527e28194abd9a76629729c880e31d72efebdfb47ec4f03a70b00
+languages:
+  - zh

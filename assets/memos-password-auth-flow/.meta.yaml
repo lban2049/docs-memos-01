@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: password-auth-flow
+  key: memos-password-auth-flow
+  desc: 用户名密码认证流程图，展示登录、令牌颁发和刷新的完整流程
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T05:00:17.822Z
+  shared: false
+documents:
+  - path: api/auth
+    hash: 02a26b020b86dc09cfec71b6dbd8eacc01d0cc7124814c313d2f4d41ee454af4
+languages:
+  - zh

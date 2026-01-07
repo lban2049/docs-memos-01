@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: features-overview
+  key: features-features-overview
+  desc: Memos 功能模块概览图，展示笔记、用户、附件、标签等模块之间的关系
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T04:59:46.547Z
+  shared: false
+documents:
+  - path: features
+    hash: 7b355f9649ca9a2504181a136a3c82a350b544510377fbbf6718ce230c2e1955
+languages:
+  - zh

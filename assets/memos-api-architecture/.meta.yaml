@@ -1,0 +1,14 @@
+kind: image
+slot:
+  id: api-architecture
+  key: memos-api-architecture
+  desc: Memos API 架构图，展示 Connect RPC 和 REST API 的关系，以及与后端服务的交互
+generation:
+  model: google/gemini-2.0-flash-preview-image-generation
+  createdAt: 2026-01-07T05:00:25.963Z
+  shared: false
+documents:
+  - path: api
+    hash: 4df614c42627e61f5aa45ee9110583efdd8357287a0a4090140f617f77f82f63
+languages:
+  - zh

@@ -8,7 +8,7 @@ Memos is an open-source, self-hosted note-taking service. It focuses on privacy 
 
 ### Core Features
 
-Memos is designed with the philosophy of "simple, fast, and private," offering the following core features:
+Memos is designed with the philosophy of "simple, fast, private" and offers the following core features:
 
 - **🔒 Privacy-First Architecture**
   - Self-hosted on your infrastructure with zero telemetry
@@ -17,23 +17,23 @@ Memos is designed with the philosophy of "simple, fast, and private," offering t
 
 - **📝 Markdown Native Support**
   - Full markdown support
-  - Plain text storage with portable data
+  - Plain text storage for portable data
 
-- **⚡ Lightning-Fast Performance**
+- **⚡ Blazing Fast Performance**
   - Built with Go backend and React frontend
   - Optimized for performance at any scale
 
 - **🐳 Simple Deployment**
   - Install with a single Docker command
-  - Support for SQLite, MySQL, and PostgreSQL
+  - Supports SQLite, MySQL, and PostgreSQL
 
-- **🔗 Developer-Friendly**
+- **🔗 Developer Friendly**
   - Complete REST and gRPC APIs
   - Easy integration into existing workflows
 
 - **🎨 Beautiful Interface**
   - Clean, modern design with dark mode support
-  - Mobile-responsive layout
+  - Responsive layout for mobile devices
 
 ## Why Choose Memos
 
@@ -41,20 +41,20 @@ Compared to cloud services, Memos offers better privacy, cost, and control:
 
 | Feature | Memos | Cloud Services |
 |------|-------|--------|
-| **Privacy** | ✅ Self-hosted with zero telemetry | ❌ Data on third-party servers |
-| **Cost** | ✅ Free forever, MIT licensed | ❌ Subscription fees |
-| **Performance** | ✅ Instant load with no latency | ⚠️ Dependent on internet |
+| **Privacy** | ✅ Self-hosted, zero telemetry | ❌ Data on third-party servers |
+| **Cost** | ✅ Forever free, MIT licensed | ❌ Subscription fees |
+| **Performance** | ✅ Instant loading, no latency | ⚠️ Depends on internet |
 | **Ownership** | ✅ Full control and export | ❌ Vendor lock-in |
-| **API Access** | ✅ Full REST + gRPC APIs | ⚠️ Limited or paid |
+| **API Access** | ✅ Complete REST + gRPC API | ⚠️ Limited or paid |
 | **Customization** | ✅ Open source, forkable | ❌ Closed ecosystem |
 
 ## Technical Architecture
 
-Memos uses a modern technology stack to ensure high performance and maintainability:
+Memos uses a modern tech stack to ensure high performance and maintainability:
 
 <!-- afs:image id="architecture-overview" key="memos-architecture" desc="Memos system architecture diagram showing the relationships between frontend, backend, API layer, and database" -->
 
-### Technology Stack
+### Tech Stack
 
 **Backend:**
 - Go 1.25
@@ -74,23 +74,23 @@ Memos uses a modern technology stack to ensure high performance and maintainabil
 - PostgreSQL (optional)
 
 **API Layer:**
-- Connect RPC (browser clients)
+- Connect RPC (browser client)
 - gRPC-Gateway (REST API)
 
 ### Architecture Highlights
 
 1. **Dual-Protocol API Layer**: Supports both Connect RPC and REST API to meet different client needs
-2. **Abstracted Storage Layer**: Unified Driver interface supporting multiple databases
+2. **Abstract Storage Layer**: Unified Driver interface supporting multiple databases
 3. **In-Memory Caching**: Cache optimization for frequently accessed data (users, settings)
 4. **Plugin System**: Extensible plugin mechanism supporting scheduling, email, webhooks, and more
 
 ## License
 
-Memos is open-sourced under the [MIT License](https://github.com/usememos/memos/blob/main/LICENSE), allowing you to freely use, modify, and distribute it.
+Memos is open source under the [MIT License](https://github.com/usememos/memos/blob/main/LICENSE), allowing you to freely use, modify, and distribute it.
 
 ## Privacy Policy
 
-Memos is built with privacy as a core principle. As a self-hosted application, all data remains on your infrastructure. No telemetry, no tracking, no data collection.
+Memos is built with privacy as a core principle. As a self-hosted application, all data is stored on your infrastructure. No telemetry, no tracking, no data collection.
 
 ---
 

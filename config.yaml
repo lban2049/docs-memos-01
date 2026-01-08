@@ -3,7 +3,7 @@ workspaceVersion: "1.0"
 createdAt: "2026-01-07T02:20:00Z"
 
 # Project information
-projectName: "Memos"
+projectName: "Memos 0107"
 projectDesc: "A privacy-first, lightweight note-taking service"
 locale: "zh"
 
@@ -15,11 +15,14 @@ source:
   branch: "main"
 
 # Documentation settings (for publish)
-projectLogo: ""
-translateLanguages: []
+projectLogo: https://avatars.githubusercontent.com/u/95764151?v=4
+translateLanguages:
+  - "zh"
+  - "en"
+  - "ja"
 
 appUrl: https://bbqa6fhpf6d34dhv6aadz5fqwz7bs6t6kkvv3lhmok4.did.abtnet.io
-boardId: memos-OB46
+boardId: memos-0107
 # Checkout ID for document deployment service
 checkoutId: ""
 # Should sync branding for documentation
